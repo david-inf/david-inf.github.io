@@ -1,3 +1,6 @@
-posts/
+# Hugo output
 public/
+resources/
 .hugo_build.lock
+
+posts/

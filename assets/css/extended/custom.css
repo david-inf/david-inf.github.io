@@ -1,0 +1,13 @@
+/* Loaded automatically by PaperMod. Colors come from the theme, so dark mode works. */
+
+/* Role/date line under a heading */
+.post-content p.meta {
+    margin-top: -12px;
+    color: var(--secondary);
+    font-size: 0.9em;
+}
+
+.post-content h2 {
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--tertiary);
+}
